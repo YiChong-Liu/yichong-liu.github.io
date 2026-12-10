@@ -282,6 +282,24 @@ main section {
   color: var(--text-secondary);
 }
 
+.hero-branding {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 48px;
+}
+
+.hero-branding img {
+  height: 20px;
+  width: auto;
+}
+
+.hero-branding span {
+  font-size: 13px;
+  color: var(--text-secondary);
+  letter-spacing: 0.02em;
+}
+
 .hero-glow {
   position: absolute;
   top: -18%;
