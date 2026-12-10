@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08090b" />
+    <meta
+      name="description"
+      content="小Q智能萌宠能力介绍：中英日三语对话、视觉理解、长期记忆、动作表达与互动游戏。"
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/brand/smallq-favicon.svg" />
+    <link rel="alternate icon" href="assets/brand/smallq-favicon.svg" />
+    <title>小Q · 有感知，也有回应</title>
+    <script type="module" crossorigin src="./assets/index-DzJV9u2v.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CjpsNOGx.css">
+  </head>
+  <body>
+    <div id="app">
+      <div class="site-noise" aria-hidden="true"></div>
+
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="小Q首页">
+          <img src="assets/brand/huaqin-logo.png" alt="华勤技术" />
+          <span class="brand-divider"></span>
+          <span class="brand-product">
+            <strong data-i18n="brand.name">小Q</strong>
+            <small>AI COMPANION</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="页面导航">
+          <a href="#listen" data-i18n="nav.capabilities">能力</a>
+          <a href="#play" data-i18n="nav.play">一起玩</a>
+          <a href="#technology" data-i18n="nav.technology">技术</a>
+          <a href="#specs" data-i18n="nav.specs">规格</a>
+        </nav>
+
+        <div class="header-tools">
+          <div class="language-switch" role="group" aria-label="Language">
+            <button class="is-active" data-lang="zh" type="button">中</button>
+            <button data-lang="en" type="button">EN</button>
+            <button data-lang="ja" type="button">日</button>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" id="top" data-scene="hero">
+          <div class="hero-copy reveal-group">
+            <p class="eyebrow reveal"><span>01 / 09</span> SMALL Q / DEVICE EXPERIENCE</p>
+            <h1 class="reveal" data-i18n-html="hero.title">
+              有感知，<br /><em>也有回应。</em>
+            </h1>
+            <p class="hero-lede reveal" data-i18n="hero.lede">
+              小Q是一位会听、会看、会记，也会陪你玩的智能萌宠。
+              每一次互动，都有眼神、声音、灯光和动作回应。
+            </p>
+            <div class="hero-actions reveal">
+              <a class="primary-action" href="#listen">
+                <span data-i18n="actions.explore">探索小Q能力</span><i>↘</i>
+              </a>
+              <a class="secondary-action" href="#technology" data-i18n="actions.technology">
+                查看技术栈
+              </a>
+            </div>
+            <div class="hero-metrics reveal" aria-label="小Q核心能力">
+              <span><b>ZH · EN · JA</b><small data-i18n="metrics.languages">三语对话</small></span>
+              <span><b>160 × 160</b><small data-i18n="metrics.eyes">双眼显示</small></span>
+              <span><b>MEMORY</b><small data-i18n="metrics.memory">长期记忆</small></span>
+            </div>
+          </div>
+
+          <div class="hero-readout" aria-label="小Q状态">
+            <span class="readout-label">PRODUCT RENDER / LIVE</span>
+            <strong id="hero-state">IDLE / READY</strong>
+            <span id="hero-state-detail" data-i18n="states.heroDetail">眼睛、灯光与动作都已就绪</span>
+          </div>
+
+          <div class="scroll-cue" aria-hidden="true">
+            <span>SCROLL TO MEET Q</span>
+            <i></i>
+          </div>
+        </section>
+
+        <section class="chapter chapter-intro" id="listen" data-scene="listen">
+          <div class="chapter-copy">
+            <p class="eyebrow"><span>02 / 09</span> LISTEN / SPEAK</p>
+            <h2 data-i18n-html="listen.title">叫它一声，<br /><em>它就转向你。</em></h2>
+            <p data-i18n="listen.body">
+              小Q支持中文、英文、日文语音交互。说出“小Q同学”或“华勤小Q”，
+              它会从声音方向转向你，再接住自然的多轮对话。
+            </p>
+          </div>
+          <div class="chapter-signal">
+            <div class="signal-waveform" aria-hidden="true">
+              <svg viewBox="0 0 360 160" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="signalWaveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#5effc9" />
+                    <stop offset="28%" stop-color="#75e8ff" />
+                    <stop offset="58%" stop-color="#9a9cff" />
+                    <stop offset="82%" stop-color="#c991ff" />
+                    <stop offset="100%" stop-color="#ffb08c" />
+                  </linearGradient>
+                </defs>
+                <path class="signal-wave trace-01" d="M 0 55 C 25 47 43 63 68 55 S 111 47 137 55 S 182 63 208 55 S 252 47 278 55 S 326 63 360 55" />
+                <path class="signal-wave trace-02" d="M 0 61 C 25 49 43 73 68 61 S 111 49 137 61 S 182 73 208 61 S 252 49 278 61 S 326 73 360 61" />
+                <path class="signal-wave trace-03" d="M 0 67 C 25 51 43 83 68 67 S 111 51 137 67 S 182 83 208 67 S 252 51 278 67 S 326 83 360 67" />
+                <path class="signal-wave trace-04" d="M 0 73 C 25 53 43 93 68 73 S 111 53 137 73 S 182 93 208 73 S 252 53 278 73 S 326 93 360 73" />
+                <path class="signal-wave trace-05" d="M 0 79 C 25 55 43 103 68 79 S 111 55 137 79 S 182 103 208 79 S 252 55 278 79 S 326 103 360 79" />
+                <path class="signal-wave trace-core" d="M 0 85 C 25 57 43 113 68 85 S 111 57 137 85 S 182 113 208 85 S 252 57 278 85 S 326 113 360 85" />
+                <path class="signal-wave trace-07" d="M 0 91 C 25 67 43 115 68 91 S 111 67 137 91 S 182 115 208 91 S 252 67 278 91 S 326 115 360 91" />
+                <path class="signal-wave trace-08" d="M 0 97 C 25 77 43 117 68 97 S 111 77 137 97 S 182 117 208 97 S 252 77 278 97 S 326 117 360 97" />
+                <path class="signal-wave trace-09" d="M 0 103 C 25 87 43 119 68 103 S 111 87 137 103 S 182 119 208 103 S 252 87 278 103 S 326 119 360 103" />
+                <path class="signal-wave trace-10" d="M 0 109 C 25 97 43 121 68 109 S 111 97 137 109 S 182 121 208 109 S 252 97 278 109 S 326 121 360 109" />
+                <path class="signal-wave trace-11" d="M 0 115 C 25 107 43 123 68 115 S 111 107 137 115 S 182 123 208 115 S 252 107 278 115 S 326 123 360 115" />
+              </svg>
+            </div>
+            <div class="signal-core" data-i18n="listen.wakeWord">小Q同学 / 华勤小Q</div>
+            <span>ZH / EN / JA</span>
+          </div>
+        </section>
+
+        <section class="chapter chapter-see" id="see" data-scene="see">
+          <div class="chapter-copy">
+            <p class="eyebrow"><span>03 / 09</span> SEE / UNDERSTAND</p>
+            <h2 data-i18n-html="see.title">它不只是看见，<br /><em>还会理解。</em></h2>
+            <p data-i18n="see.body">
+              需要时，小Q才会开启显式视觉会话，理解眼前的物体与场景，
+              并通过手势识别和你玩猜拳、读心术等互动游戏。
+            </p>
+          </div>
+          <div class="vision-console">
+            <div class="console-top"><span>VISION SESSION</span><b>ACTIVE</b></div>
+            <div class="console-grid">
+              <span class="vision-aura"></span>
+              <span class="vision-scan"></span>
+              <span class="vision-lens"></span>
+              <span class="vision-node vision-object">OBJECT</span>
+              <span class="vision-node vision-gesture">GESTURE</span>
+              <span class="vision-node vision-scene">SCENE</span>
+              <span class="target-dot"></span>
+              <span class="target-line horizontal"></span>
+              <span class="target-line vertical"></span>
+              <span class="console-caption">OBJECT / GESTURE / SCENE</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="chapter chapter-memory" id="remember" data-scene="remember">
+          <div class="chapter-copy">
+            <p class="eyebrow"><span>04 / 09</span> REMEMBER / CONTINUE</p>
+            <h2 data-i18n-html="memory.title">记住重要的，<br /><em>自然地接着聊。</em></h2>
+            <p data-i18n="memory.body">
+              你可以让小Q记住姓名、偏好、近期事项和动作名称。
+              在之后的交流中，它会自然承接这些重要信息。
+            </p>
+          </div>
+          <div class="memory-rail">
+            <div class="memory-node active"><span>01</span><b data-i18n="memory.name">姓名与称呼</b><small>identity</small></div>
+            <div class="memory-node"><span>02</span><b data-i18n="memory.preference">稳定偏好</b><small>preference</small></div>
+            <div class="memory-node"><span>03</span><b data-i18n="memory.routine">动作名称</b><small>routine</small></div>
+            <div class="memory-link"></div>
+          </div>
+        </section>
+
+        <section class="chapter chapter-move" id="move" data-scene="move">
+          <div class="chapter-copy">
+            <p class="eyebrow"><span>05 / 09</span> MOVE / EXPRESS</p>
+            <h2 data-i18n-html="move.title">眼神之外，<br /><em>身体也会说话。</em></h2>
+            <p data-i18n="move.body">
+              点头、摇头、挥手、转向、前进、后退、跳舞，
+              再加上双眼与HQ灯光，小Q会把“收到”变成看得见的回应。
+            </p>
+          </div>
+          <div class="motion-trace">
+            <div class="motion-trace-head"><span>MOTION OUTPUT</span><b>ACTIVE</b></div>
+            <div class="motion-map" aria-hidden="true">
+              <span class="motion-energy energy-one"></span>
+              <span class="motion-energy energy-two"></span>
+              <span class="motion-energy energy-three"></span>
+              <span class="motion-map-ring ring-wide"></span>
+              <span class="motion-map-ring ring-tight"></span>
+              <span class="motion-map-sweep"></span>
+              <span class="motion-map-core"><b>Q</b><small>SYNC</small></span>
+              <span class="motion-map-node node-head"><i></i><b>HEAD</b></span>
+              <span class="motion-map-node node-arms"><i></i><b>ARMS</b></span>
+              <span class="motion-map-node node-platform"><i></i><b>PLATFORM</b></span>
+            </div>
+            <div class="motion-trace-legend">
+              <span><i></i>HEAD</span>
+              <span><i></i>ARMS</span>
+              <span><i></i>PLATFORM</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="capability-section" id="capabilities" data-scene="capabilities">
+          <div class="section-heading">
+            <p class="eyebrow"><span>06 / 09</span> CAPABILITY SPECTRUM</p>
+            <h2 data-i18n-html="capability.title">一种形象，<br /><em>多种感知与表达。</em></h2>
+            <p data-i18n="capability.body">
+              语音、视觉、触摸、记忆和动作由场景系统统一编排，
+              让每种能力都在合适的时刻出现。
+            </p>
+          </div>
+          <div class="capability-orbit" aria-label="小Q能力图">
+            <svg viewBox="0 0 700 520" aria-hidden="true">
+              <path d="M350 260 C238 140 160 118 78 104" />
+              <path d="M350 260 C214 242 146 250 60 260" />
+              <path d="M350 260 C238 378 160 404 78 416" />
+              <path d="M350 260 C462 140 540 118 622 104" />
+              <path d="M350 260 C486 242 554 250 640 260" />
+              <path d="M350 260 C462 378 540 404 622 416" />
+            </svg>
+            <div class="orbit-core"><b>Q</b><span>SCENE CORE</span></div>
+            <div class="orbit-node node-listen"><i></i><b data-i18n="capability.listen">听见</b><small>ZH / EN / JA</small></div>
+            <div class="orbit-node node-see"><i></i><b data-i18n="capability.see">看见</b><small>OBJECT / GESTURE</small></div>
+            <div class="orbit-node node-touch"><i></i><b data-i18n="capability.touch">触摸</b><small>HEAD / FACE</small></div>
+            <div class="orbit-node node-memory"><i></i><b data-i18n="capability.remember">记得</b><small>PERSONAL CONTEXT</small></div>
+            <div class="orbit-node node-express"><i></i><b data-i18n="capability.express">表达</b><small>EYES / HQ / VOICE</small></div>
+            <div class="orbit-node node-move"><i></i><b data-i18n="capability.move">行动</b><small>HEAD / ARMS / BASE</small></div>
+          </div>
+        </section>
+
+        <section class="play-section" id="play" data-scene="play">
+          <div class="play-heading">
+            <p class="eyebrow"><span>07 / 09</span> PLAY / TOGETHER</p>
+            <h2 data-i18n-html="play.title">把能力变成<br /><em>一起玩的时刻。</em></h2>
+          </div>
+          <div class="play-list" role="list">
+            <div role="listitem"><span>01</span><b data-i18n="play.memory">摸摸记忆</b><small data-i18n="play.memoryDetail">最多 8 轮触摸顺序</small></div>
+            <div role="listitem"><span>02</span><b data-i18n="play.rps">石头剪刀布</b><small data-i18n="play.rpsDetail">看得见的同时出牌</small></div>
+            <div role="listitem"><span>03</span><b data-i18n="play.mind">手势读心术</b><small data-i18n="play.mindDetail">用手势回答二十问</small></div>
+            <div role="listitem"><span>04</span><b data-i18n="play.expression">表情猜猜乐</b><small data-i18n="play.expressionDetail">用表情完成互动挑战</small></div>
+            <div role="listitem"><span>05</span><b data-i18n="play.action">小Q动作记忆</b><small data-i18n="play.actionDetail">把你的动作教给它</small></div>
+          </div>
+        </section>
+
+        <section class="technology-section" id="technology" data-scene="technology">
+          <div class="section-heading tech-heading">
+            <p class="eyebrow"><span>08 / 09</span> INTELLIGENCE STACK</p>
+            <h2 data-i18n-html="technology.title">从听见一句话，<br /><em>到做出一次回应。</em></h2>
+            <p data-i18n="technology.body">
+              小Q把本地唤醒、端侧语音识别、云端大模型、流式语音合成、
+              显式视觉与设备端场景编排连接成一条完整链路。
+            </p>
+          </div>
+          <div class="technology-rail" role="list">
+            <div role="listitem"><span>WAKE</span><b>Huwen / GX8008</b><small data-i18n="technology.wake">声源方向与产品唤醒</small></div>
+            <div role="listitem"><span>ASR</span><b>SenseVoice</b><small data-i18n="technology.asr">端侧中英日语音识别</small></div>
+            <div role="listitem"><span>LLM</span><b>Qwen</b><small data-i18n="technology.llm">流式对话与工具调用</small></div>
+            <div role="listitem"><span>TTS</span><b>CosyVoice</b><small data-i18n="technology.tts">流式三语语音合成</small></div>
+            <div role="listitem"><span>VISION</span><b>Qwen3.7-Flash</b><small data-i18n="technology.vision">物体与场景理解</small></div>
+            <div role="listitem"><span>GESTURE</span><b>MediaPipe</b><small data-i18n="technology.gesture">显式手势会话</small></div>
+            <div role="listitem"><span>EMOTION</span><b>HQ Face Emotion</b><small data-i18n="technology.expression">自研表情识别</small></div>
+            <div role="listitem"><span>PRESENCE</span><b>HQ Person Presence</b><small data-i18n="technology.presence">自研人体在场 / 离场检测</small></div>
+            <div role="listitem"><span>DISTANCE</span><b>HQ Face Depth</b><small data-i18n="technology.distance">自研人脸距离感知</small></div>
+          </div>
+        </section>
+
+        <section class="spec-section" id="specs" data-scene="specs">
+          <div class="section-heading spec-heading">
+            <p class="eyebrow"><span>09 / 09</span> DEVICE SPECIFICATION</p>
+            <h2 data-i18n-html="specs.title">亲和的外观，<br /><em>完整的交互硬件。</em></h2>
+          </div>
+          <div class="spec-table" role="table" aria-label="小Q产品规格">
+            <div role="row"><span role="rowheader" data-i18n="specs.size">尺寸</span><b role="cell">235.2 × 177.4 × 127.2 mm</b></div>
+            <div role="row"><span role="rowheader" data-i18n="specs.display">屏幕</span><b role="cell">0.71″ OLED × 2</b></div>
+            <div role="row"><span role="rowheader" data-i18n="specs.chip">芯片</span><b role="cell">RK3576</b></div>
+            <div role="row"><span role="rowheader" data-i18n="specs.camera">摄像头</span><b role="cell">5 MP</b></div>
+            <div role="row"><span role="rowheader" data-i18n="specs.memory">内存</span><b role="cell">8 GB + 64 GB</b></div>
+            <div role="row"><span role="rowheader" data-i18n="specs.battery">电池</span><b role="cell">5000 mAh / 3.6 V</b></div>
+            <div role="row"><span role="rowheader" data-i18n="specs.motion">运动</span><b role="cell" data-i18n="specs.motionValue">六自由度手臂 / 360° 旋转平台</b></div>
+            <div role="row"><span role="rowheader" data-i18n="specs.language">语言</span><b role="cell">中文 / English / 日本語</b></div>
+          </div>
+          <div class="spec-note">
+            <img src="assets/brand/huaqin-logo.png" alt="华勤技术" />
+            <p data-i18n="specs.note">
+              产品能力以当前软件版本与设备配置为准。视觉能力仅在显式会话中开启。
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <img src="assets/brand/huaqin-logo.png" alt="华勤技术" />
+        <span>SMALL Q / INTELLIGENT COMPANION</span>
+        <a href="#top" data-i18n="actions.backTop">回到开场 ↑</a>
+      </footer>
+
+      <div class="product-visual" id="product-visual" aria-hidden="true">
+        <div class="product-light-field"></div>
+        <div class="product-orbit orbit-one"></div>
+        <div class="product-orbit orbit-two"></div>
+        <div class="product-layout">
+          <div class="product-stage">
+            <img class="product-state is-active" src="assets/robot/states/hero.webp" alt="" draggable="false" />
+            <img class="product-state" src="assets/robot/states/hero.webp" alt="" draggable="false" />
+            <span class="product-scan"></span>
+          </div>
+        </div>
+        <div class="product-plinth">
+          <i></i>
+          <span>Q / ACTIVE FIELD</span>
+        </div>
+        <div class="product-telemetry">
+          <span>01 / CAMERA</span>
+          <span>02 / DUAL EYES</span>
+          <span>03 / MOTION</span>
+        </div>
+      </div>
+
+      <div class="scene-overlay" aria-hidden="true">
+        <div class="scene-beam beam-one"></div>
+        <div class="scene-beam beam-two"></div>
+        <div class="scene-grid"></div>
+        <div class="scene-axis"></div>
+        <div class="light-sweep sweep-one"></div>
+        <div class="light-sweep sweep-two"></div>
+        <div class="scene-vignette"></div>
+      </div>
+      <div class="webgl-layer" aria-hidden="true"></div>
+    </div>
+  </body>
+</html>

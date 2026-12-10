@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">Little Q runtime architecture</title>
+  <desc id="desc">Voice, perception and interaction inputs flow through AI models, scene orchestration and robot output channels.</desc>
+  <style>
+    text { font-family: Inter, "Segoe UI", "Microsoft YaHei", sans-serif; }
+    .lane { fill: #0d1116; stroke: #28323a; stroke-width: 1; stroke-dasharray: 6 6; }
+    .lane-label { fill: #68747b; font-size: 11px; font-weight: 600; }
+    .node { fill: #11171d; stroke: #394650; stroke-width: 1.4; }
+    .node-core { fill: #10191d; stroke: #50e3ff; stroke-width: 1.8; }
+    .node-model { fill: #17151d; stroke: #ad83ff; stroke-width: 1.5; }
+    .node-memory { fill: #17170f; stroke: #f6ca64; stroke-width: 1.5; stroke-dasharray: 5 4; }
+    .title { fill: #f5f7f7; font-size: 14px; font-weight: 600; text-anchor: middle; }
+    .sub { fill: #89959b; font-size: 10px; text-anchor: middle; }
+    .edge-voice { fill: none; stroke: #50e3ff; stroke-width: 2; }
+    .edge-vision { fill: none; stroke: #ff7668; stroke-width: 2; }
+    .edge-action { fill: none; stroke: #63f6c4; stroke-width: 2; }
+    .edge-memory { fill: none; stroke: #f6ca64; stroke-width: 1.6; stroke-dasharray: 5 4; }
+    .legend { fill: #7a858b; font-size: 10px; }
+  </style>
+  <defs>
+    <marker id="arrow-voice" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0,9 3.5,0 7" fill="#50e3ff"/>
+    </marker>
+    <marker id="arrow-vision" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0,9 3.5,0 7" fill="#ff7668"/>
+    </marker>
+    <marker id="arrow-action" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0,9 3.5,0 7" fill="#63f6c4"/>
+    </marker>
+    <marker id="arrow-memory" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0,9 3.5,0 7" fill="#f6ca64"/>
+    </marker>
+  </defs>
+
+  <rect class="lane" x="22" y="48" width="916" height="116" rx="8"/>
+  <rect class="lane" x="22" y="184" width="916" height="116" rx="8"/>
+  <rect class="lane" x="22" y="320" width="916" height="116" rx="8"/>
+  <text class="lane-label" x="38" y="70">VOICE</text>
+  <text class="lane-label" x="38" y="206">PERCEPTION</text>
+  <text class="lane-label" x="38" y="342">INTERACTION</text>
+
+  <path class="edge-voice" marker-end="url(#arrow-voice)" d="M196 108 H250"/>
+  <path class="edge-voice" marker-end="url(#arrow-voice)" d="M406 108 H454"/>
+  <path class="edge-voice" marker-end="url(#arrow-voice)" d="M610 108 H636 V242 H674"/>
+  <path class="edge-voice" marker-end="url(#arrow-voice)" d="M830 230 H852 V108 H820"/>
+
+  <path class="edge-vision" marker-end="url(#arrow-vision)" d="M196 244 H250"/>
+  <path class="edge-vision" marker-end="url(#arrow-vision)" d="M406 244 H674"/>
+  <path class="edge-vision" marker-end="url(#arrow-vision)" d="M830 244 H852"/>
+
+  <path class="edge-action" marker-end="url(#arrow-action)" d="M196 380 H250"/>
+  <path class="edge-action" marker-end="url(#arrow-action)" d="M406 380 H636 V258 H674"/>
+  <path class="edge-action" marker-end="url(#arrow-action)" d="M830 258 H852 V380 H820"/>
+
+  <path class="edge-memory" marker-end="url(#arrow-memory)" d="M532 344 V146"/>
+  <path class="edge-memory" marker-end="url(#arrow-memory)" d="M508 146 V344"/>
+
+  <g transform="translate(60 78)">
+    <rect class="node" width="136" height="60" rx="7"/>
+    <text class="title" x="68" y="26">Huwen Wake</text>
+    <text class="sub" x="68" y="44">Direction / GX8008</text>
+  </g>
+  <g transform="translate(250 78)">
+    <rect class="node" width="156" height="60" rx="7"/>
+    <text class="title" x="78" y="26">SenseVoice</text>
+    <text class="sub" x="78" y="44">On-device ASR</text>
+  </g>
+  <g transform="translate(454 78)">
+    <rect class="node-model" width="156" height="60" rx="8"/>
+    <rect x="458" y="82" width="148" height="52" rx="6" fill="none" stroke="#ad83ff" stroke-width="0.6" opacity="0.4"/>
+    <text class="title" x="78" y="26">Qwen Agent</text>
+    <text class="sub" x="78" y="44">Reasoning + tools</text>
+  </g>
+
+  <g transform="translate(60 214)">
+    <rect class="node" width="136" height="60" rx="7"/>
+    <text class="title" x="68" y="26">Camera</text>
+    <text class="sub" x="68" y="44">Explicit session</text>
+  </g>
+  <g transform="translate(250 214)">
+    <rect class="node-model" width="156" height="60" rx="8"/>
+    <text class="title" x="78" y="26">Qwen3.7-Flash</text>
+    <text class="sub" x="78" y="44">Object understanding</text>
+  </g>
+  <g transform="translate(674 212)">
+    <rect class="node-core" width="156" height="64" rx="8"/>
+    <rect x="678" y="216" width="148" height="56" rx="6" fill="none" stroke="#50e3ff" stroke-width="0.6" opacity="0.45"/>
+    <text class="title" x="78" y="28">Scene Runtime</text>
+    <text class="sub" x="78" y="47">Typed channel arbitration</text>
+  </g>
+  <g transform="translate(852 214)">
+    <rect class="node" width="82" height="60" rx="7"/>
+    <text class="title" x="41" y="26">Eyes</text>
+    <text class="sub" x="41" y="44">HQ light</text>
+  </g>
+
+  <g transform="translate(60 350)">
+    <rect class="node" width="136" height="60" rx="7"/>
+    <text class="title" x="68" y="26">Touch</text>
+    <text class="sub" x="68" y="44">Games / feedback</text>
+  </g>
+  <g transform="translate(250 350)">
+    <rect class="node" width="156" height="60" rx="7"/>
+    <text class="title" x="78" y="26">MediaPipe</text>
+    <text class="sub" x="78" y="44">Gesture recognition</text>
+  </g>
+  <g transform="translate(454 350)">
+    <rect class="node-memory" width="156" height="60" rx="8"/>
+    <text class="title" x="78" y="26">Local Memory</text>
+    <text class="sub" x="78" y="44">Profiles + preferences</text>
+  </g>
+  <g transform="translate(820 350)">
+    <rect class="node" width="114" height="60" rx="7"/>
+    <text class="title" x="57" y="26">Motion</text>
+    <text class="sub" x="57" y="44">Head / arms / base</text>
+  </g>
+
+  <g transform="translate(708 78)">
+    <rect class="node" width="112" height="60" rx="7"/>
+    <text class="title" x="56" y="26">CosyVoice</text>
+    <text class="sub" x="56" y="44">Streaming TTS</text>
+  </g>
+
+  <g transform="translate(30 476)">
+    <line x1="0" y1="8" x2="26" y2="8" class="edge-voice"/>
+    <text class="legend" x="34" y="12">voice stream</text>
+    <line x1="145" y1="8" x2="171" y2="8" class="edge-vision"/>
+    <text class="legend" x="179" y="12">visual facts</text>
+    <line x1="286" y1="8" x2="312" y2="8" class="edge-action"/>
+    <text class="legend" x="320" y="12">robot actions</text>
+    <line x1="430" y1="8" x2="456" y2="8" class="edge-memory"/>
+    <text class="legend" x="464" y="12">memory read / write</text>
+  </g>
+</svg>
