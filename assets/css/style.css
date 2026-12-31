@@ -922,12 +922,12 @@ h3.page-title::after {
 .project-row {
   display: flex;
   flex-wrap: wrap;
-  margin: -12px;
+  margin: -20px;
 }
 
 .project-col {
   display: flex;
-  padding: 12px;
+  padding: 20px;
 }
 
 .project-card {
@@ -951,4 +951,8 @@ h3.page-title::after {
 
 .project-desc {
   color: #555;
+}
+
+#projects.section {
+  min-height: 100vh;
 }
