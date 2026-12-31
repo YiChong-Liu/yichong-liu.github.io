@@ -4,7 +4,8 @@ const I18N = {
     nav: { about: '关于我', experience: '经历', projects: '项目', education: '教育', contact: '联系方式' },
     hero: {
       greeting: '你好，我是',
-      typing: ['具身算法工程师', 'AIoT 产品开发者', '终身学习者'],
+      name: '刘一翀。',
+      typing: ['具身算法工程师', 'AIoT 产品开发者', '保持好奇心的开拓者'],
       education: 'UIUC 计算机科学硕士 | UMass Amherst 计算机科学学士'
     },
     buttons: { read: '了解更多', contact: '联系我' },
@@ -122,7 +123,8 @@ const I18N = {
     nav: { about: 'About', experience: 'Experience', projects: 'Projects', education: 'Education', contact: 'Contact' },
     hero: {
       greeting: "Hi, I'm",
-      typing: ['Embodied AI Algorithm Engineer', 'AIoT Product Developer', 'Lifelong Learner'],
+      name: 'Yichong Liu.',
+      typing: ['Embodied AI Algorithm Engineer', 'AIoT Product Developer', 'Curious Pioneer'],
       education: 'M.S. in Computer Science @UIUC | B.S. in Computer Science @UMass Amherst'
     },
     buttons: { read: 'Read More', contact: 'Contact Me' },
@@ -323,17 +325,18 @@ const renderers = {
       const col = el('div', 'col s12 m6 l6 education-col');
       const card = el('div', 'card education-card');
       const content = el('div', 'card-content');
-      const head = el('p', 'education-school');
-      head.appendChild(link(item.school, item.url, 'teal-text hoverline'));
+      const head = el('div', 'education-head');
+      const schoolRow = el('div', 'education-row');
+      const school = el('span', 'education-school');
+      school.appendChild(link(item.school, item.url, 'teal-text hoverline'));
+      schoolRow.appendChild(school);
+      schoolRow.appendChild(el('span', 'brown-text education-location', item.location));
+      head.appendChild(schoolRow);
+      const degreeRow = el('div', 'education-row');
+      degreeRow.appendChild(el('span', 'education-degree', item.degree));
+      degreeRow.appendChild(el('span', 'education-date', item.date));
+      head.appendChild(degreeRow);
       content.appendChild(head);
-      content.appendChild(el('p', 'brown-text education-location', item.location));
-      const degree = el('p', 'education-degree');
-      degree.appendChild(el('b', '', dict.labels.degree + ': '));
-      degree.appendChild(document.createTextNode(item.degree));
-      degree.appendChild(el('br'));
-      degree.appendChild(el('b', '', dict.labels.duration + ': '));
-      degree.appendChild(document.createTextNode(item.date));
-      content.appendChild(degree);
       if (item.cs || item.math) {
         const wrap = el('div', 'education-coursework');
         wrap.appendChild(el('p', 'education-coursework-title', dict.labels.coursework));

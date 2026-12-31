@@ -380,11 +380,16 @@ h3 {
   margin-bottom: 60px;
 }
 
+#experience .card-content > p:first-child {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
 .card .role {
   font-size: 1.25rem;
-  position: absolute;
-  right: 38px;
-  top: 35px;
+  line-height: inherit;
 }
 
 .card li a {
@@ -799,6 +804,10 @@ h3.page-title::after {
   background-color: #f1f5f9;
 }
 
+.lang-toggle:focus {
+  background-color: #ffffff;
+}
+
 /* Education */
 
 #education .education-col {
@@ -815,24 +824,41 @@ h3.page-title::after {
   flex: 1 1 auto;
 }
 
+#education .education-head {
+  margin-bottom: 18px;
+}
+
+#education .education-row {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+#education .education-row + .education-row {
+  margin-top: 6px;
+}
+
 #education .education-school {
   font-size: 1.25rem;
   font-weight: 500;
-  line-height: 1.3;
-  margin: 0 0 4px;
-  padding: 0;
+  line-height: 1.4;
 }
 
-#education .education-location {
-  font-size: 1rem;
-  margin: 0 0 16px;
-  padding: 0;
+#education .education-school a {
+  color: inherit;
+}
+
+#education .education-location,
+#education .education-degree,
+#education .education-date {
+  font-size: 1.05rem;
+  line-height: 1.4;
 }
 
 #education .education-degree {
-  font-size: 1rem;
-  line-height: 1.7;
-  margin: 0;
+  color: #333;
+  font-weight: 500;
 }
 
 #education .education-coursework {
