@@ -703,3 +703,28 @@ small {
     background-position-x: 30%;
   }
 }
+
+/* Language toggle button */
+
+.lang-toggle {
+  background: transparent;
+  border: none;
+  border-left: 3px solid transparent;
+  color: #333;
+  cursor: pointer;
+  display: block;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  height: auto;
+  line-height: 100%;
+  padding: 10px 0 12px 27px;
+  text-align: left;
+  text-transform: none;
+  width: 100%;
+}
+
+.lang-toggle:hover {
+  background-color: #fafafa;
+  border-left-color: #1D4ED8;
+}
