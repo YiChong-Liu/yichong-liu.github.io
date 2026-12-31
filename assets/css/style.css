@@ -11,7 +11,7 @@
   /* background-size: cover;  */
   margin: -31px; 
   margin-left:-7px;
-  border: 6px solid rgba(0, 77, 64, 0.4); 
+  border: 6px solid rgba(30, 41, 59, 0.35); 
   border-radius: 50% !important;
 }
 
@@ -85,8 +85,8 @@
   position: relative;
   padding: 11px 35px;
   background: #fff;
-  color: #3B82F6;
-  border: 2px solid #fff;
+  color: #1e293b;
+  border: 2px solid #1e293b;
   font-weight: 600;
   font-size: 15px;
   letter-spacing: 1px;
@@ -97,8 +97,8 @@
 }
 
 .readme:hover {
-  background: #2563EB;
-  border-color: #2563EB;
+  background: #1e293b;
+  border-color: #1e293b;
   color: #fff;
 }
 
@@ -107,8 +107,8 @@
   position: relative;
   padding: 11px 35px;
   background: none;
-  color: #fff;
-  border: 2px solid #fff;
+  color: #b8860b;
+  border: 2px solid #b8860b;
   font-weight: 600;
   font-size: 15px;
   letter-spacing: 1px;
@@ -119,8 +119,8 @@
 }
 
 .contactme:hover{
-  color: #3B82F6;
-  background-color: white;
+  color: #fff;
+  background-color: #b8860b;
 }
 /* main body */
 
@@ -143,10 +143,19 @@ body {
 } */
 
 a {
-  color: #004d40;
+  color: #334155;
 }
 
 /* main blockqoute */
+
+/* blockquote {
+  border-left: 5px solid #94a3b8;
+  color: #475569;
+  font-size: 125%;
+  font-weight: 400;
+  margin: 20px 0;
+  padding-left: 1.5rem;
+} */
 
 /* blockquote {
   border-left: 5px solid #795548;
@@ -156,15 +165,6 @@ a {
   margin: 20px 0;
   padding-left: 1.5rem;
 } */
-
-blockquote {
-  border-left: 5px solid #795548;
-  color: #795548;
-  font-size: 125%;
-  font-weight: 400;
-  margin: 20px 0;
-  padding-left: 1.5rem;
-}
 
 blockquote * {
   font-size: inherit;
@@ -203,7 +203,7 @@ nav i {
 } */
 
 main {
-  background: url(../../assets/img/bg.png) repeat;
+  background: #f7f8fa;
   padding-left: 190px;
 }
 
@@ -240,7 +240,7 @@ ul.side-nav li {
 
 ul.side-nav.fixed a {
   box-sizing: content-box;
-  color: #1D4ED8;
+  color: #334155;
   display: block;
   line-height: 100%;
   padding: 10px 0 12px;
@@ -349,12 +349,13 @@ h3 {
 }
 
 #intro.section .underline {
-  border-bottom: 5px solid #24305e;
+  background-color: #334155;
+  border-bottom: 2px solid #b8860b;
 }
 
 #intro.section .teal {
   background: transparent !important;
-  color: #60A5FA;
+  color: #334155;
   padding: 0 10px;
 }
 
@@ -374,6 +375,8 @@ h3 {
 }
 
 .card {
+  border-radius: 6px;
+  box-shadow: 0 2px 12px rgba(30, 41, 59, 0.08);
   margin-bottom: 60px;
 }
 
@@ -386,12 +389,12 @@ h3 {
 
 .card li a {
   margin-right: 0;
-  color: #333;
-  border-bottom: 2px solid #ffab40;
+  color: #334155;
+  border-bottom: 2px solid #b8860b;
 }
 
 .card li a:hover {
-  color: #333;
+  color: #1e293b;
   font-weight: 500;
 }
 
@@ -431,7 +434,7 @@ h3 {
 
 .card-action span {
   font-size: 85%;
-  color: #666;
+  color: #64748b;
 }
 
 .card ul {
@@ -454,6 +457,7 @@ h3 {
 }
 
 .card .card-content .card-title {
+  font-weight: 500;
   line-height: 2.5rem;
 }
 
@@ -476,7 +480,7 @@ a.hoverline {
 } */
 
 a.hoverline:hover {
-  border-bottom: 3px solid #2563EB !important; /* Pure tech blue */
+  border-bottom: 3px solid #b8860b !important;
 }
 
 .card.large .card-content p {
@@ -512,6 +516,14 @@ a.hoverline:hover {
   position: relative;
 }
 
+.contact-buttons {
+  text-align: center;
+}
+
+.contact-buttons .btn-floating {
+  margin: 0 10px;
+}
+
 #experience .col.s12.m2 {
   text-align: center;
 }
@@ -527,13 +539,13 @@ small {
 }
 
 .grey-text {
-  color: #666 !important;
+  color: #64748b !important;
 }
 
 /* main .teal-text */
 
 .teal-text {
-  color: #2563EB !important;
+  color: #334155 !important;
 }
 
 /* .teal-text {
@@ -543,13 +555,32 @@ small {
 /* .teal */
 
 .teal {
-  background: linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%) !important; /* Only for section title bars */
+  background: transparent !important;
+}
+
+h3.page-title {
+  color: #1e293b !important;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+h3.page-title::after {
+  background-color: #b8860b;
+  content: '';
+  display: block;
+  height: 3px;
+  margin-top: 14px;
+  width: 48px;
+}
+
+.card .brown-text {
+  color: #64748b;
 }
 
 /* Hero section override: no background on teal spans */
 #intro.section .teal {
   background: transparent !important;
-  color: #2563EB !important;
+  color: #1e293b !important;
   padding: 0 10px;
 }
 
@@ -594,7 +625,7 @@ small {
     position: absolute;
   }
   nav a.button-collapse, nav a.button-collapse i {
-    color: #009688;
+    color: #334155;
     height: 56px;
     line-height: 56px;
   }
@@ -676,9 +707,9 @@ small {
     bottom: initial;
   }
   #contact a.btn-floating.btn-large {
-    display: block;
+    display: inline-block;
     text-align: center;
-    margin: 0 auto;
+    margin: 0 10px;
   }
   #intro.section {
     background-position-x: 30%;
@@ -698,21 +729,21 @@ small {
   margin: 0;
   padding: 6px 16px;
   background-color: #ffffff;
-  border: 1px solid #2563EB;
+  border: 1px solid #334155;
   border-radius: 20px;
-  color: #2563EB;
+  color: #334155;
   font-family: inherit;
   font-size: 0.95rem;
   font-weight: 600;
   line-height: 1.4;
   text-align: center;
   text-transform: none;
-  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.18);
+  box-shadow: 0 2px 6px rgba(30, 41, 59, 0.18);
   cursor: pointer;
 }
 
 .lang-toggle:hover {
-  background-color: #eff4ff;
+  background-color: #f1f5f9;
 }
 
 /* Education */
@@ -773,7 +804,7 @@ small {
 }
 
 #education .education-group-label {
-  color: #795548;
+  color: #64748b;
   display: inline-block;
   font-size: 0.95rem;
   font-weight: 500;
@@ -786,7 +817,7 @@ small {
 }
 
 #education .education-course {
-  background-color: #f3f6fb;
+  background-color: #f1f5f9;
   border-radius: 4px;
   color: #333;
   display: inline-block;

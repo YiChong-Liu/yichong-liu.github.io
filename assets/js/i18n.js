@@ -9,7 +9,7 @@ const I18N = {
     },
     buttons: { read: '了解更多', contact: '联系我' },
     about: {
-      intro: '2025 年 12 月毕业于伊利诺伊大学厄巴纳-香槟分校（UIUC），获计算机科学硕士学位，本科毕业于马萨诸塞大学阿默斯特分校。现任华勤技术具身算法工程师，从事 AIoT 创新硬件产品开发。',
+      intro: '2025 年 12 月毕业于伊利诺伊大学厄巴纳-香槟分校（UIUC），获计算机科学硕士学位，本科毕业于马萨诸塞大学阿默斯特分校，获计算机科学学士学位。现任华勤技术具身算法工程师，从事 AIoT 创新硬件产品开发。',
       stackTitle: '技术栈',
       stack: [
         { label: '编程语言', items: 'C, Java, C++, JavaScript, HTML/CSS, SQL, Python, MATLAB' },
@@ -24,12 +24,16 @@ const I18N = {
         org: '华勤技术',
         url: '',
         role: '具身算法工程师',
-        points: ['负责 AIoT 创新硬件产品开发，主要使用 C 语言。'],
+        points: [
+          '负责 AI 设备产品线从概念到交付的完整流程，包括市场调研、产品定义、硬件选型、软件应用与软硬件集成。',
+          '将 AI 助手拓展至更多类型的 AI 设备，落地 AI 办公助手产品。',
+          '推进业务拓展与新客户开发（含海外客户），并通过技术展会、行业活动及合作伙伴对接积累行业资源。'
+        ],
         skills: 'C, Linux, AIoT',
-        date: '2026.03 – 至今 | 中国西安'
+        date: '2026.03 – 至今 | 中国陕西西安'
       },
       {
-        org: 'Manning CICS',
+        org: '马萨诸塞大学阿默斯特分校 Manning CICS（计算机学院）',
         url: 'https://www.cics.umass.edu/',
         role: '本科课程助教',
         points: [
@@ -37,7 +41,7 @@ const I18N = {
           '负责作业评分，在线上及每周线下实验课答疑。'
         ],
         skills: '操作系统, C/C++, Linux, VS Code',
-        date: '2022.09 – 2023.05 | 美国阿默斯特'
+        date: '2022.09 – 2023.05 | 美国马萨诸塞州阿默斯特'
       },
       {
         org: 'SciQuel',
@@ -48,7 +52,7 @@ const I18N = {
           '使用 Git 和 GitHub 管理代码仓库与 Pull Request，负责网站在 Heroku 和 Vercel 上的部署。'
         ],
         skills: 'HTML, CSS, JavaScript, React.js, Next.js, Git, Heroku, Vercel',
-        date: '2022.06 – 2022.08 | 美国剑桥'
+        date: '2022.06 – 2022.08 | 美国马萨诸塞州剑桥'
       }
     ],
     projects: [
@@ -138,12 +142,16 @@ const I18N = {
         org: 'Huaqin Technology',
         url: '',
         role: 'Embodied AI Algorithm Engineer',
-        points: ['Develop innovative AIoT hardware products, mainly in C.'],
+        points: [
+          'Build an AI device product line from concept to delivery, covering market research, product definition, hardware sourcing, software application and software-hardware integration.',
+          'Extend the AI assistant into a broader family of AI devices, with an AI office assistant brought to market.',
+          'Drive business development and new client acquisition (including overseas), and build industry connections through technology exhibitions, industry events and partner engagements.'
+        ],
         skills: 'C, Linux, AIoT',
-        date: 'Mar 2026 – Present | Xi\'an, China'
+        date: 'Mar 2026 – Present | Xi\'an, Shaanxi, China'
       },
       {
-        org: 'Manning CICS',
+        org: 'Manning CICS, UMass Amherst',
         url: 'https://www.cics.umass.edu/',
         role: 'Undergraduate Course Assistant',
         points: [
@@ -151,7 +159,7 @@ const I18N = {
           'Graded assignments and answered questions both online and during weekly in-person labs.'
         ],
         skills: 'Operating System, C/C++, Linux, VS Code',
-        date: 'Sep 2022 – May 2023 | Amherst, MA'
+        date: 'Sep 2022 – May 2023 | Amherst, MA, USA'
       },
       {
         org: 'SciQuel',
@@ -162,7 +170,7 @@ const I18N = {
           'Managed the code repository and pull requests with Git and GitHub, and deployed the site on Heroku and Vercel.'
         ],
         skills: 'HTML, CSS, JavaScript, React.js, Next.js, Git, Heroku, Vercel',
-        date: 'Jun 2022 – Aug 2022 | Cambridge, MA'
+        date: 'Jun 2022 – Aug 2022 | Cambridge, MA, USA'
       }
     ],
     projects: [
