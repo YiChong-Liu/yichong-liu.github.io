@@ -11,13 +11,15 @@
   /* background-size: cover;  */
   margin: -31px; 
   margin-left:-7px;
-  border: 6px solid rgba(30, 41, 59, 0.35); 
+  border: 4px solid #b8860b; 
   border-radius: 50% !important;
 }
 
 .profile-pic img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 18%;
 }
 
 .tracker {
@@ -306,8 +308,9 @@ h3 {
 }
 
 .section {
-  padding-bottom: 30px;
+  padding-bottom: 60px;
   padding-top: 0;
+}
   position: relative;
 }
 
@@ -383,8 +386,17 @@ h3 {
 #experience .card-content > p:first-child {
   align-items: baseline;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+  gap: 12px;
+}
+
+#experience .card-content > p:first-child > * {
+  flex: 0 1 auto;
+}
+
+#experience .card-content > p:first-child .role {
+  flex: 0 0 auto;
+  margin-left: auto;
+  white-space: nowrap;
 }
 
 .card .role {
@@ -911,10 +923,12 @@ h3.page-title::after {
 .project-row {
   display: flex;
   flex-wrap: wrap;
+  margin: -12px;
 }
 
 .project-col {
   display: flex;
+  padding: 12px;
 }
 
 .project-card {
