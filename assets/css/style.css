@@ -479,25 +479,6 @@ a.hoverline:hover {
   border-bottom: 3px solid #2563EB !important; /* Pure tech blue */
 }
 
-#skills .card.large {
-  height: 360px;
-}
-
-#skills h4 {
-  border-bottom: 1px solid #ddd;
-  margin-bottom: 30px;
-  padding-bottom: 20px;
-}
-
-#skills .col img.responsive-img {
-  margin: 0 auto;
-  max-height: 100px;
-  padding-bottom: 10px;
-  text-align: center;
-  vertical-align: middle;
-  display: table-cell;
-}
-
 .card.large .card-content p {
   color: inherit;
   margin: 0;
@@ -707,24 +688,144 @@ small {
 /* Language toggle button */
 
 .lang-toggle {
-  background: transparent;
-  border: none;
-  border-left: 3px solid transparent;
-  color: #333;
-  cursor: pointer;
-  display: block;
-  font-family: inherit;
-  font-size: 1rem;
-  font-weight: bold;
+  position: fixed;
+  top: 10px;
+  right: 16px;
+  z-index: 998;
+  display: inline-block;
+  width: auto;
   height: auto;
-  line-height: 100%;
-  padding: 10px 0 12px 27px;
-  text-align: left;
+  margin: 0;
+  padding: 6px 16px;
+  background-color: #ffffff;
+  border: 1px solid #2563EB;
+  border-radius: 20px;
+  color: #2563EB;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
   text-transform: none;
-  width: 100%;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.18);
+  cursor: pointer;
 }
 
 .lang-toggle:hover {
-  background-color: #fafafa;
-  border-left-color: #1D4ED8;
+  background-color: #eff4ff;
+}
+
+/* Education */
+
+#education .education-col {
+  display: flex;
+}
+
+#education .education-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+#education .education-card .card-content {
+  flex: 1 1 auto;
+}
+
+#education .education-school {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 0 0 4px;
+  padding: 0;
+}
+
+#education .education-location {
+  font-size: 1rem;
+  margin: 0 0 16px;
+  padding: 0;
+}
+
+#education .education-degree {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+#education .education-coursework {
+  border-top: 1px solid #ddd;
+  margin-top: 18px;
+  padding-top: 18px;
+}
+
+#education .education-coursework-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 10px;
+  padding: 0;
+}
+
+#education .education-group {
+  margin-bottom: 14px;
+}
+
+#education .education-group:last-child {
+  margin-bottom: 0;
+}
+
+#education .education-group-label {
+  color: #795548;
+  display: inline-block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+#education .education-course-list {
+  line-height: 2.4;
+  margin-bottom: -6px;
+}
+
+#education .education-course {
+  background-color: #f3f6fb;
+  border-radius: 4px;
+  color: #333;
+  display: inline-block;
+  font-size: 0.95rem;
+  margin: 0 10px 6px 0;
+  padding: 2px 10px;
+  white-space: nowrap;
+}
+
+/* Projects */
+
+.project-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.project-col {
+  display: flex;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0;
+}
+
+.project-card .card-content {
+  flex: 1 1 auto;
+  text-align: left;
+}
+
+.project-name {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.project-desc {
+  color: #555;
 }

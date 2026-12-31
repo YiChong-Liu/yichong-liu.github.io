@@ -1,7 +1,7 @@
 const I18N = {
   zh: {
     meta: { title: '刘一翀的个人主页', desc: '华勤技术具身算法工程师，专注于 AIoT 创新硬件产品的开发。' },
-    nav: { about: '关于我', experience: '经历', projects: '项目', skills: '技能', education: '教育', contact: '联系方式' },
+    nav: { about: '关于我', experience: '经历', projects: '项目', education: '教育', contact: '联系方式' },
     hero: {
       greeting: '你好，我是',
       typing: ['具身算法工程师', 'AIoT 产品开发者', '终身学习者'],
@@ -87,16 +87,6 @@ const I18N = {
         tags: ['Java']
       }
     ],
-    skillsCards: [
-      { title: '编程语言与数据库', items: ['Java', 'C', 'C++', 'HTML5', 'CSS3', 'JavaScript', 'Python', 'MySQL', 'PostgreSQL', 'MATLAB'] },
-      { title: '库', items: ['NumPy', 'Pandas', 'Matplotlib'] },
-      { title: '框架', items: ['React', 'Spring Boot', 'Bootstrap', 'PyTorch'] },
-      { title: '其他', items: ['Git', 'Docker', 'AWS', 'Heroku'] }
-    ],
-    llmTitle: '大模型',
-    llms: ['ChatGPT', 'Gemini', 'DeepSeek', '通义千问', '豆包', 'Kimi', 'MiMo', '阿里云百炼'],
-    agentTitle: 'Agent 工具',
-    agents: ['Codex', 'Muse', 'Trae', 'Cursor', 'GitHub Copilot'],
     labels: { degree: '学位', duration: '时间', coursework: '相关课程', cs: '计算机课程', math: '数学课程', accomplishments: '项目详情', skills: '技能与工具' },
     listSep: '：',
     groups: { work: '华勤技术 · 自研项目', personal: '个人项目' },
@@ -125,7 +115,7 @@ const I18N = {
   },
   en: {
     meta: { title: "Yichong Liu's Homepage", desc: 'Embodied AI Algorithm Engineer at Huaqin Technology, focused on innovative AIoT hardware products.' },
-    nav: { about: 'About', experience: 'Experience', projects: 'Projects', skills: 'Skills', education: 'Education', contact: 'Contact' },
+    nav: { about: 'About', experience: 'Experience', projects: 'Projects', education: 'Education', contact: 'Contact' },
     hero: {
       greeting: "Hi, I'm",
       typing: ['Embodied AI Algorithm Engineer', 'AIoT Product Developer', 'Lifelong Learner'],
@@ -211,16 +201,6 @@ const I18N = {
         tags: ['Java']
       }
     ],
-    skillsCards: [
-      { title: 'Languages and Databases', items: ['Java', 'C', 'C++', 'HTML5', 'CSS3', 'JavaScript', 'Python', 'MySQL', 'PostgreSQL', 'MATLAB'] },
-      { title: 'Libraries', items: ['NumPy', 'Pandas', 'Matplotlib'] },
-      { title: 'Frameworks', items: ['React', 'Spring Boot', 'Bootstrap', 'PyTorch'] },
-      { title: 'Other', items: ['Git', 'Docker', 'AWS', 'Heroku'] }
-    ],
-    llmTitle: 'LLMs',
-    llms: ['ChatGPT', 'Gemini', 'DeepSeek', 'Qwen', 'Doubao', 'Kimi', 'MiMo', 'Alibaba Cloud Bailian'],
-    agentTitle: 'Agent Tools',
-    agents: ['Codex', 'Muse', 'Trae', 'Cursor', 'GitHub Copilot'],
     labels: { degree: 'Degree', duration: 'Duration', coursework: 'Relevant Courseworks', cs: 'CS Courses', math: 'Math Courses', accomplishments: 'Accomplishments', skills: 'Skills & Tools' },
     listSep: ': ',
     groups: { work: 'Huaqin Technology · Work Projects', personal: 'Personal Projects' },
@@ -275,28 +255,6 @@ function link(text, href, className) {
   return node;
 }
 
-const ICONS = {
-  Java: 'java.png', C: 'C.png', 'C++': 'C++.png', HTML5: 'html5-300x300.jpg', CSS3: 'css3-300x300.jpg',
-  JavaScript: 'javascript.png', Python: 'python-logo-1-300x300.jpg', MySQL: 'mysql-logo-1-300x300.jpg',
-  PostgreSQL: 'postgresql-logo.png', MATLAB: 'Matlab_Logo.png',
-  NumPy: 'numpy-logo-1-500x500.jpg', Pandas: 'pandas-logo-2-500x500.jpg', Matplotlib: 'matplotlib-logo-1-500x500.jpg',
-  React: 'React.png', 'Spring Boot': 'springboot.png', Bootstrap: 'bootstrap.png', PyTorch: 'pytorch-logo.png',
-  Git: 'git.png', Docker: 'docker.webp', AWS: 'aws.png', Heroku: 'heroku.png'
-};
-
-function icon(name) {
-  const col = el('div', 'col s4 m2');
-  if (ICONS[name]) {
-    const img = document.createElement('img');
-    img.alt = '';
-    img.src = '/assets/img/' + ICONS[name];
-    img.className = 'responsive-img';
-    col.appendChild(img);
-  }
-  col.appendChild(document.createTextNode(name));
-  return col;
-}
-
 function labeled(tag, label, text) {
   const node = el(tag);
   node.appendChild(el('b', '', label));
@@ -335,53 +293,33 @@ const renderers = {
     });
   },
   projects(dict, target) {
-    ['work', 'personal'].forEach(group => {
-      const items = dict.projects.filter(item => item.group === group);
-      if (!items.length) return;
-      target.appendChild(el('h5', 'brown-text light', dict.groups[group]));
-      const row = el('div', 'row');
-      items.forEach(item => {
-        const col = el('div', 'col s12 m6 l4');
-        const card = el('div', 'card');
-        const content = el('div', 'card-content');
-        content.appendChild(link(item.name, item.url, 'teal-text hoverline'));
-        content.appendChild(el('p', '', item.desc));
-        if (item.tags && item.tags.length) {
-          content.appendChild(el('p', 'grey-text', item.tags.join(' · ')));
-        }
-        card.appendChild(content);
-        col.appendChild(card);
-        row.appendChild(col);
-      });
-      target.appendChild(row);
-    });
-  },
-  skills(dict, target) {
-    const cards = dict.skillsCards.concat([
-      { title: dict.llmTitle, items: dict.llms },
-      { title: dict.agentTitle, items: dict.agents }
-    ]);
-    cards.forEach(item => {
-      const card = el('div', 'card');
+    const row = el('div', 'row project-row');
+    dict.projects.forEach(item => {
+      const col = el('div', 'col s12 m6 l4 project-col');
+      const card = el('div', 'card project-card');
       const content = el('div', 'card-content');
-      content.appendChild(el('h4', 'brown-text light', item.title));
-      const row = el('div', 'row text-center');
-      item.items.forEach(name => row.appendChild(icon(name)));
-      content.appendChild(row);
+      content.appendChild(el('div', 'project-name'));
+      content.lastChild.appendChild(link(item.name, item.url, 'teal-text hoverline'));
+      content.appendChild(el('p', 'project-desc', item.desc));
+      if (item.tags && item.tags.length) {
+        content.appendChild(el('p', 'grey-text project-tags', item.tags.join(' · ')));
+      }
       card.appendChild(content);
-      target.appendChild(card);
+      col.appendChild(card);
+      row.appendChild(col);
     });
+    target.appendChild(row);
   },
   education(dict, target) {
     dict.education.forEach(item => {
-      const col = el('div', 'col s12 m6 l6');
-      const card = el('div', 'card');
+      const col = el('div', 'col s12 m6 l6 education-col');
+      const card = el('div', 'card education-card');
       const content = el('div', 'card-content');
-      const head = el('p');
+      const head = el('p', 'education-school');
       head.appendChild(link(item.school, item.url, 'teal-text hoverline'));
       content.appendChild(head);
-      content.appendChild(el('p', 'brown-text', item.location));
-      const degree = el('p');
+      content.appendChild(el('p', 'brown-text education-location', item.location));
+      const degree = el('p', 'education-degree');
       degree.appendChild(el('b', '', dict.labels.degree + ': '));
       degree.appendChild(document.createTextNode(item.degree));
       degree.appendChild(el('br'));
@@ -389,14 +327,22 @@ const renderers = {
       degree.appendChild(document.createTextNode(item.date));
       content.appendChild(degree);
       if (item.cs || item.math) {
-        const wrap = el('ul');
-        const inner = el('li');
-        inner.appendChild(el('b', '', dict.labels.coursework + ':'));
-        const list = el('ul');
-        if (item.cs) list.appendChild(labeled('li', dict.labels.cs + ': ', item.cs));
-        if (item.math) list.appendChild(labeled('li', dict.labels.math + ': ', item.math));
-        inner.appendChild(list);
-        wrap.appendChild(inner);
+        const wrap = el('div', 'education-coursework');
+        wrap.appendChild(el('p', 'education-coursework-title', dict.labels.coursework));
+        const addGroup = (label, text) => {
+          if (!text) return;
+          const group = el('div', 'education-group');
+          group.appendChild(el('span', 'education-group-label', label));
+          const list = el('div', 'education-course-list');
+          text.split('、').join(',').split(',').forEach(course => {
+            course = course.trim();
+            if (course) list.appendChild(el('span', 'education-course', course));
+          });
+          group.appendChild(list);
+          wrap.appendChild(group);
+        };
+        addGroup(dict.labels.cs, item.cs);
+        addGroup(dict.labels.math, item.math);
         content.appendChild(wrap);
       }
       card.appendChild(content);
@@ -415,8 +361,11 @@ function detectLanguage() {
   return browser ? (browser.startsWith('zh') ? 'zh' : 'en') : 'zh';
 }
 
+let currentLang = 'zh';
+
 function applyLanguage(lang) {
   const dict = I18N[lang];
+  currentLang = lang;
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
   document.title = dict.meta.title;
   const desc = document.querySelector('meta[name="description"]');
@@ -463,6 +412,6 @@ applyLanguage(detectLanguage());
 
 document.querySelectorAll('.lang-toggle').forEach(button => {
   button.addEventListener('click', () => {
-    switchLanguage(document.documentElement.lang === 'zh' ? 'en' : 'zh');
+    switchLanguage(currentLang === 'zh' ? 'en' : 'zh');
   });
 });
