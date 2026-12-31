@@ -224,16 +224,13 @@
     <!-- Eight Section: Contact -->
     <section id="contact" class="section scrollspy full-height">
       <h3 class="page-title white-text teal" data-i18n="nav.contact">联系方式</h3>
-      <div class="container contact-buttons">
-        <a aria-label="Email Yichong" href="mailto:yichongliu23@gmail.com" target="_blank" data-position="top"
-          data-tooltip="Email Yichong" class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i
-            class="fa fa-envelope"></i></a>
-        <a aria-label="View Yichong on GitHub" href="https://github.com/YiChong-Liu" target="_blank"
-          data-position="top" data-tooltip="View Yichong on GitHub"
-          class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i class="fa fa-github"></i></a>
-        <a aria-label="View Yichong on LinkedIn" href="https://www.linkedin.com/in/yichong-liu/" target="_blank"
-          data-position="top" data-tooltip="View Yichong on LinkedIn"
-          class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i class="fa fa-linkedin"></i></a>
+      <div class="contact-icons">
+        <a aria-label="Email Yichong" href="mailto:yichongliu23@gmail.com" target="_blank" class="contact-icon email">
+          <i class="fa fa-envelope"></i></a>
+        <a aria-label="View Yichong on GitHub" href="https://github.com/YiChong-Liu" target="_blank" class="contact-icon github">
+          <i class="fa fa-github"></i></a>
+        <a aria-label="View Yichong on LinkedIn" href="https://www.linkedin.com/in/yichong-liu/" target="_blank" class="contact-icon linkedin">
+          <i class="fa fa-linkedin"></i></a>
       </div>
     </section>
   </main>
@@ -241,8 +238,9 @@
   <!-- typed.js -->
   <script src="assets/vendor/typed.js/typed.min.js"></script>
 
-  <!-- jQuery-->
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+  <!-- jQuery (国内可达镜像，加载失败时回退到 cdnjs)-->
+  <script src="https://cdn.bootcdn.net/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+  <script>window.jQuery || document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.11.2/jquery.min.js"><\/script>');</script>
 
   <!-- Materialize - Compiled and minified JavaScript-->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/js/materialize.min.js"></script>

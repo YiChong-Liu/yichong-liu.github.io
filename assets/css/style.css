@@ -510,18 +510,72 @@ a.hoverline:hover {
   margin-bottom: 0;
 }
 
-#contact a:not(.btn-floating) {
-  bottom: 6px;
-  left: 20px;
-  position: relative;
+#contact.section {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
-.contact-buttons {
+#contact h3.page-title {
+  margin-bottom: 56px;
+}
+
+.contact-icons {
   text-align: center;
+  white-space: nowrap;
 }
 
-.contact-buttons .btn-floating {
-  margin: 0 10px;
+.contact-icon {
+  background-color: #ffffff;
+  border: 2px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(30, 41, 59, 0.12);
+  color: #334155;
+  display: inline-block;
+  font-size: 30px;
+  height: 64px;
+  line-height: 60px;
+  margin: 0 14px;
+  text-align: center;
+  transition: all 0.25s ease;
+  vertical-align: middle;
+  width: 64px;
+}
+
+.contact-icon.github {
+  color: #000000;
+}
+
+.contact-icon.linkedin {
+  color: #0077b5;
+}
+
+.contact-icon.email {
+  color: #334155;
+}
+
+.contact-icon:hover {
+  border-color: #334155;
+  box-shadow: 0 10px 26px rgba(30, 41, 59, 0.22);
+  transform: translateY(-4px);
+}
+
+.contact-icon.email:hover {
+  background-color: #334155;
+  color: #ffffff;
+}
+
+.contact-icon.github:hover {
+  background-color: #000000;
+  border-color: #000000;
+  color: #ffffff;
+}
+
+.contact-icon.linkedin:hover {
+  background-color: #0077b5;
+  border-color: #0077b5;
+  color: #ffffff;
 }
 
 #experience .col.s12.m2 {
@@ -649,6 +703,7 @@ h3.page-title::after {
     text-align: center;
     width: 100%;
     position: absolute;
+    pointer-events: none;
   }
   .name-title>span, .name-title>a {
     position: relative;
@@ -656,7 +711,8 @@ h3.page-title::after {
   }
   .name-title a {
     font-size: 22px;
-    display: block;
+    display: inline-block;
+    pointer-events: auto;
   }
   .name-title span {
     display: block;
@@ -700,16 +756,13 @@ h3.page-title::after {
     position: relative;
     bottom: 15px;
   }
-  #contact a:not(.btn-floating) {
-    text-align: center;
-    display: block;
-    left: initial;
-    bottom: initial;
-  }
-  #contact a.btn-floating.btn-large {
-    display: inline-block;
-    text-align: center;
-    margin: 0 10px;
+  .contact-icon {
+    border-radius: 16px;
+    font-size: 26px;
+    height: 56px;
+    line-height: 52px;
+    margin: 0 8px;
+    width: 56px;
   }
   #intro.section {
     background-position-x: 30%;
