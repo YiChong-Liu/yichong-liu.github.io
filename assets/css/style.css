@@ -310,6 +310,7 @@ h3 {
 .section {
   padding-bottom: 60px;
   padding-top: 0;
+}
   position: relative;
 }
 
@@ -334,8 +335,7 @@ h3 {
   font-weight: 400;
   left: 0;
   position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
+  top: 0;
 }
 
 /* #intro.section .container *:not(span) {
@@ -741,12 +741,6 @@ h3.page-title::after {
   }
   section#intro {
     margin-bottom: -64px;
-  }
-  #intro.section .container {
-    top: calc(50% - 32px);
-  }
-  #intro.section .content {
-    margin-top: 0 !important;
   }
   .card .role {
     position: relative;
